@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+.mamba/
+
+# Jupyter
+.ipynb_checkpoints/
+hw02_setup_tools/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
